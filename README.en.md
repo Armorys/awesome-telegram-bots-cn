@@ -162,7 +162,6 @@ Resource bots may surface third-party content; check legality yourself.
 | **[@smss](https://t.me/smss)** | Shenma Search: find related groups and channel resources | ~577K |
 | **⭐ [@souqings](https://t.me/souqings)** | SOUQING (our own) | — |
 | **[@SearcheeBot](https://t.me/SearcheeBot)** | Search Telegram channels and groups (by TGStat) | ~250K |
-| **[@jsjs](https://t.me/jsjs?start=ref2477BE58)** | Jisou (main entry) | — |
 | **[@kuai](https://t.me/kuai?start=a_2Z0VBTY)** | Kuaisou: fast search | — |
 | **[@soula](https://t.me/soula)** | Soula: keyword search for groups, channels and resources | ~23K |
 | **[@aiso](https://t.me/aiso)** | aiso Chinese search: find groups and public content by keyword | ~18K |
