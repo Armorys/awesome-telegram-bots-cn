@@ -46,7 +46,7 @@
 | 机器人 | 场景 | 说明 |
 |------|------|------|
 | **[BotFather](https://t.me/BotFather)** | 创建机器人 | 官方入口：创建和管理你自己的机器人 |
-| **[极搜](https://t.me/jisou?start=a_6471342391)** | 资源搜索 | 搜索群、频道、视频、音乐、电影、新闻 |
+| **[极搜](https://t.me/jsjs?start=ref2477BE58)** | 资源搜索 | 搜索群、频道、视频、音乐、电影、新闻 |
 | **[Combot](https://t.me/combot)** | 群管理 | 功能全面的群管理、统计与反垃圾 |
 | **[Shieldy](https://t.me/shieldy_bot)** | 入群验证 | 新人验证码验证，拦截刷群机器人 |
 | **[GPT-4 Telegram Bot](https://t.me/GPT4Telegrambot)** | AI 对话 | ChatGPT、Claude、Gemini、DeepSeek 与 AI 绘画，月活约 508 万 |
@@ -157,13 +157,13 @@ AI 机器人迭代很快，本节只收录已核验主页、仍在活跃运营�
 
 | 机器人 | 功能说明 | 月活（参考） |
 |------|------|------|
-| **[@jiso](https://t.me/jisou?start=a_6471342391)** | 极搜：搜索群、频道、视频、音乐、电影、新闻，综合能力强 | 约 37 万 |
+| **[@jiso](https://t.me/jsjs?start=ref2477BE58)** | 极搜：搜索群、频道、视频、音乐、电影、新闻，综合能力强 | 约 37 万 |
 | **[@soso](https://t.me/soso?start=a_6471342391)** | SOSO 搜搜：关键词搜索群组、频道、视频 | 约 112 万 |
 | **[@CJSY](https://t.me/CJSY)** | 超级索引：多维度搜索群组、频道与媒体 | 约 84 万 |
 | **[@smss](https://t.me/smss)** | 神马搜索：搜索关联群组与频道资源 | 约 58 万 |
 | **[@souqings](https://t.me/souqings)** | 搜擎 · SOUQING | — |
 | **[@SearcheeBot](https://t.me/SearcheeBot)** | 搜索 Telegram 频道与群组（TGStat 出品） | 约 25 万 |
-| **[@jisou](https://t.me/jisou?start=a_6471342391)** | 极搜（主入口） | — |
+| **[@jisou](https://t.me/jsjs?start=ref2477BE58)** | 极搜（主入口） | — |
 | **[@kuai](https://t.me/kuai?start=a_2Z0VBTY)** | 快搜 | — |
 | **[@soula](https://t.me/soula)** | 搜啦：关键词检索群组、频道与资源 | 约 2.3 万 |
 | **[@aiso](https://t.me/aiso)** | aiso 中文搜索：发送词语查找群组与公开内容 | 约 1.8 万 |
