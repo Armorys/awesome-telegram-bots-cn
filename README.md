@@ -73,9 +73,9 @@
 - [精选必装 Top 10](#精选必装-top-10)
 - [如何把机器人加到群组](#如何把机器人加到群组)
 - [官方 & 开发工具](#官方--开发工具)
-- [AI 机器人](#ai-机器人)
-- [群组 / 频道管理](#群组--频道管理)
 - [电报资源搜索 / 福利视频](#电报资源搜索--福利视频)
+- [群组 / 频道管理](#群组--频道管理)
+- [AI 机器人](#ai-机器人)
 - [免费 / 社工库机器人](#免费--社工库机器人)
 - [下载 / 媒体处理](#下载--媒体处理)
 - [办公 / 效率工具](#办公--效率工具)
@@ -109,17 +109,31 @@
 
 ---
 
-## AI 机器人
+## 电报资源搜索 / 福利视频
 
-AI 机器人迭代很快，本节只收录已核验主页、仍在活跃运营的机器人；涉及付费的请先小额试用。更多见子项目 [Telegram AI 机器人精选](https://github.com/Armorys/awesome-telegram-bots-ai)。
+资源类机器人可能涉及第三方内容，请自行判断合法性。
 
 | 机器人 | 功能说明 | 月活（参考） |
 |------|------|------|
-| **[@GPT4Telegrambot](https://t.me/GPT4Telegrambot)** | 全能 AI：ChatGPT、Claude、Gemini、DeepSeek 对话与 AI 绘画 | 约 508 万 |
-| **[@chatgpt_tfrbot](https://t.me/chatgpt_tfrbot)** | OmniAI：多模型 AI 对话（OpenAI、Anthropic、xAI、Google、DeepSeek 等） | — |
-| **[@SigmaAIgptBot](https://t.me/SigmaAIgptBot)** | Sigma AI：ChatGPT 对话 + DALL·E 图像生成 | — |
-| **[@midjourneyfreebot](https://t.me/midjourneyfreebot)** | 免费 AI 绘画（基于 Midjourney，第三方运营） | — |
-| **[@AIImageBot](https://t.me/AIImageBot)** | Text To Image：文字生成图片 | — |
+| **[@jsjs](https://t.me/jsjs?start=ref2477BE58)** | 极搜：搜索群、频道、视频、音乐、电影、新闻，综合能力强 | 约 37 万 |
+| **[@soso](https://t.me/soso?start=a_6471342391)** | SOSO 搜搜：关键词搜索群组、频道、视频 | 约 112 万 |
+| **[@CJSY](https://t.me/CJSY)** | 超级索引：多维度搜索群组、频道与媒体 | 约 84 万 |
+| **[@smss](https://t.me/smss)** | 神马搜索：搜索关联群组与频道资源 | 约 58 万 |
+| **⭐ [@souqings](https://t.me/souqings)** | 搜擎 · SOUQING（本站自营） | — |
+| **[@SearcheeBot](https://t.me/SearcheeBot)** | 搜索 Telegram 频道与群组（TGStat 出品） | 约 25 万 |
+| **[@kuai](https://t.me/kuai?start=a_2Z0VBTY)** | 快搜 | — |
+| **[@soula](https://t.me/soula)** | 搜啦：关键词检索群组、频道与资源 | 约 2.3 万 |
+| **[@aiso](https://t.me/aiso)** | aiso 中文搜索：发送词语查找群组与公开内容 | 约 1.8 万 |
+| **[@ikuaisobot](https://t.me/ikuaisobot)** | i 快搜：中文群组与资源搜索 | — |
+| **[@sotv](https://t.me/sotv)** | 影视资源查询，支持群内使用 | 约 6.2 万 |
+| **[@sosdbot](https://t.me/sosdbot)** | 电子书搜索（@sobook） | — |
+| **[@movie_scraper_bot](https://t.me/movie_scraper_bot)** | 电影信息查询 | — |
+| **[@aliyunshare_bot](https://t.me/aliyunshare_bot)** | 阿里云盘资源搜索与投稿 | — |
+| **[@AliYunPanBot](https://t.me/AliYunPanBot)** | 阿里云盘资源搜索与投稿 | — |
+| **[@youtube](https://t.me/youtube)** | YouTube 视频搜索 | 约 23 万 |
+| **[@qunzudaquan_bot](https://t.me/qunzudaquan_bot)** | 群组大全：中文群组目录搜索 | — |
+| **[@zh_secretary_bot](https://t.me/zh_secretary_bot)** | SE 索引秘书：协助索引和发现群组与频道 | — |
+| **[@zh_groups_bot](https://t.me/zh_groups_bot)** | TGCN 群组频道狐：中文群组搜索与推荐 | — |
 
 
 ---
@@ -151,31 +165,17 @@ AI 机器人迭代很快，本节只收录已核验主页、仍在活跃运营�
 
 ---
 
-## 电报资源搜索 / 福利视频
+## AI 机器人
 
-资源类机器人可能涉及第三方内容，请自行判断合法性。
+AI 机器人迭代很快，本节只收录已核验主页、仍在活跃运营的机器人；涉及付费的请先小额试用。更多见子项目 [Telegram AI 机器人精选](https://github.com/Armorys/awesome-telegram-bots-ai)。
 
 | 机器人 | 功能说明 | 月活（参考） |
 |------|------|------|
-| **[@jsjs](https://t.me/jsjs?start=ref2477BE58)** | 极搜：搜索群、频道、视频、音乐、电影、新闻，综合能力强 | 约 37 万 |
-| **[@soso](https://t.me/soso?start=a_6471342391)** | SOSO 搜搜：关键词搜索群组、频道、视频 | 约 112 万 |
-| **[@CJSY](https://t.me/CJSY)** | 超级索引：多维度搜索群组、频道与媒体 | 约 84 万 |
-| **[@smss](https://t.me/smss)** | 神马搜索：搜索关联群组与频道资源 | 约 58 万 |
-| **⭐ [@souqings](https://t.me/souqings)** | 搜擎 · SOUQING（本站自营） | — |
-| **[@SearcheeBot](https://t.me/SearcheeBot)** | 搜索 Telegram 频道与群组（TGStat 出品） | 约 25 万 |
-| **[@kuai](https://t.me/kuai?start=a_2Z0VBTY)** | 快搜 | — |
-| **[@soula](https://t.me/soula)** | 搜啦：关键词检索群组、频道与资源 | 约 2.3 万 |
-| **[@aiso](https://t.me/aiso)** | aiso 中文搜索：发送词语查找群组与公开内容 | 约 1.8 万 |
-| **[@ikuaisobot](https://t.me/ikuaisobot)** | i 快搜：中文群组与资源搜索 | — |
-| **[@sotv](https://t.me/sotv)** | 影视资源查询，支持群内使用 | 约 6.2 万 |
-| **[@sosdbot](https://t.me/sosdbot)** | 电子书搜索（@sobook） | — |
-| **[@movie_scraper_bot](https://t.me/movie_scraper_bot)** | 电影信息查询 | — |
-| **[@aliyunshare_bot](https://t.me/aliyunshare_bot)** | 阿里云盘资源搜索与投稿 | — |
-| **[@AliYunPanBot](https://t.me/AliYunPanBot)** | 阿里云盘资源搜索与投稿 | — |
-| **[@youtube](https://t.me/youtube)** | YouTube 视频搜索 | 约 23 万 |
-| **[@qunzudaquan_bot](https://t.me/qunzudaquan_bot)** | 群组大全：中文群组目录搜索 | — |
-| **[@zh_secretary_bot](https://t.me/zh_secretary_bot)** | SE 索引秘书：协助索引和发现群组与频道 | — |
-| **[@zh_groups_bot](https://t.me/zh_groups_bot)** | TGCN 群组频道狐：中文群组搜索与推荐 | — |
+| **[@GPT4Telegrambot](https://t.me/GPT4Telegrambot)** | 全能 AI：ChatGPT、Claude、Gemini、DeepSeek 对话与 AI 绘画 | 约 508 万 |
+| **[@chatgpt_tfrbot](https://t.me/chatgpt_tfrbot)** | OmniAI：多模型 AI 对话（OpenAI、Anthropic、xAI、Google、DeepSeek 等） | — |
+| **[@SigmaAIgptBot](https://t.me/SigmaAIgptBot)** | Sigma AI：ChatGPT 对话 + DALL·E 图像生成 | — |
+| **[@midjourneyfreebot](https://t.me/midjourneyfreebot)** | 免费 AI 绘画（基于 Midjourney，第三方运营） | — |
+| **[@AIImageBot](https://t.me/AIImageBot)** | Text To Image：文字生成图片 | — |
 
 
 ---
