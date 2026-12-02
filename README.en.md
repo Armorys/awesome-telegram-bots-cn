@@ -174,6 +174,7 @@ AI bots change fast. This section only lists bots whose profiles were verified a
 | **[@SigmaAIgptBot](https://t.me/SigmaAIgptBot)** | Sigma AI: ChatGPT chat + DALL-E image generation | — |
 | **[@midjourneyfreebot](https://t.me/midjourneyfreebot)** | Free AI art generation (Midjourney-based, third-party) | — |
 | **[@AIImageBot](https://t.me/AIImageBot)** | Text To Image: generate images from text prompts | — |
+| **[@linwan_velvet_bot](https://t.me/linwan_velvet_bot)** | Bilingual AI companion: 10 characters, long-term memory, voice replies, photos and 5-second short videos (suggestive but not explicit) | — |
 
 
 ---
