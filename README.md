@@ -298,7 +298,6 @@ AI 机器人迭代很快，本节只收录已核验主页、仍在活跃运营�
 
 - **Best of Telegram** — https://bestoftelegram.com/bots
 - **StoreBot** — https://storebot.me
-- **tg.bot** — https://tg.bot/cn（人工审核的 Telegram 机器人目录，540+ 个、14 种语言；每个都标出权限、价格和风险，排名不收费。在任意聊天输入 [@seekabot_bot](https://t.me/seekabot_bot) 也能搜索）
 - **GramBots** — https://www.grambots.com
 - **Telegram 频道**：[@bots_telegrambot](https://t.me/bots_telegrambot)
 - **同类精选列表**：[codertesla/telegram-bots](https://github.com/codertesla/telegram-bots)、[TGrpg/awesome-telegram](https://github.com/TGrpg/awesome-telegram)
