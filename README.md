@@ -175,6 +175,7 @@ AI 机器人迭代很快，本节只收录已核验主页、仍在活跃运营�
 | **[@SigmaAIgptBot](https://t.me/SigmaAIgptBot)** | Sigma AI：ChatGPT 对话 + DALL·E 图像生成 | — |
 | **[@midjourneyfreebot](https://t.me/midjourneyfreebot)** | 免费 AI 绘画（基于 Midjourney，第三方运营） | — |
 | **[@AIImageBot](https://t.me/AIImageBot)** | Text To Image：文字生成图片 | — |
+| **[@linwan_velvet_bot](https://t.me/linwan_velvet_bot)** | 中英双语 AI 陪伴：10 个角色、长期记忆、语音回复、写真与 5 秒短视频（暧昧但不露骨） | — |
 
 
 ---
