@@ -298,6 +298,7 @@ Respect platform copyright rules; for personal learning use only.
 
 - **Best of Telegram** — https://bestoftelegram.com/bots
 - **StoreBot** — https://storebot.me
+- **tg.bot** — https://tg.bot/cn (A manually reviewed Telegram bot directory with 540+ bots in 14 languages; each listing shows its permissions, pricing, and risks, and rankings are not paid for. You can also search from any chat by typing [@seekabot_bot](https://t.me/seekabot_bot))
 - **GramBots** — https://www.grambots.com
 - **Telegram channel**: [@bots_telegrambot](https://t.me/bots_telegrambot)
 - **Related curated lists**: [codertesla/telegram-bots](https://github.com/codertesla/telegram-bots), [TGrpg/awesome-telegram](https://github.com/TGrpg/awesome-telegram)
