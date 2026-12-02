@@ -19,33 +19,71 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Telegram 机器人怎么找？", "acceptedAnswer": {"@type": "Answer", "text": "先按用途在本列表的分类里找；找群组、频道、视频等资源，用「电报资源搜索」分类里的极搜（@jsjs）、SOSO（@soso）、超级索引（@CJSY）。"}}, {"@type": "Question", "name": "群管理机器人推荐哪个？", "acceptedAnswer": {"@type": "Answer", "text": "要功能全面选 Combot（@combot）或 Rose（@MissRose_bot）；只需要入群验证码选 Shieldy（@shieldy_bot）或入群验证机器人（@P4CaptchaBot）；广告多再加 Protectron（@ProtectronBot）拦截链接广告。"}}, {"@type": "Question", "name": "有免费的 AI 机器人吗？", "acceptedAnswer": {"@type": "Answer", "text": "有。本列表「AI 机器人」分类收录的均为已核验仍在运营的机器人，如 @GPT4Telegrambot（月活约 508 万）。注意：不存在 OpenAI 官方的 Telegram 机器人，付费前先小额试用。"}}, {"@type": "Question", "name": "下载 YouTube / B站视频用哪个机器人？", "acceptedAnswer": {"@type": "Answer", "text": "多平台解析用 @freedlvideo_bot；YouTube 专用可用 @utubest_Bot 或 @YtbDownBot；B站解析可用 @bilibiliparse_bot。请勿下载侵权内容。"}}, {"@type": "Question", "name": "Telegram 机器人安全吗？", "acceptedAnswer": {"@type": "Answer", "text": "只授予必要权限；不要在机器人对话里输入密码、验证码、银行卡等敏感信息；涉及充值、付费 API 的格外谨慎；发现作恶机器人可向 @SpamBot 举报。"}}]}</script>
 <style>
 :root{color-scheme:light dark}
-body{font-family:-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;margin:0;line-height:1.65;background:#fff;color:#1c2733}
-@media (prefers-color-scheme:dark){body{background:#0e1621;color:#e8eef4}td,th{border-color:#2b3a4a!important}tr:nth-child(even) td{background:rgba(255,255,255,.03)}a{color:#6ab3f3!important}}
-.wrap{max-width:960px;margin:0 auto;padding:24px 16px 64px}
+*{box-sizing:border-box}
+body{font-family:-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;margin:0;line-height:1.65;background:#eef3f8;color:#1c2733}
+.topbar{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);border-bottom:1px solid #dde6ee}
+.topbar-in{max-width:1080px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px}
+.brand{font-weight:800;font-size:1.05rem;color:#0d1b30;white-space:nowrap}
+.brand span{color:#229ed9}
+.topbar nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1}
+.topbar nav::-webkit-scrollbar{display:none}
+.topbar nav a{white-space:nowrap;font-size:.85rem;padding:4px 11px;border-radius:999px;background:#e8f1f8;color:#175d85;text-decoration:none}
+.topbar nav a:hover{background:#229ed9;color:#fff}
+.topbar .ext{font-size:.85rem;color:#175d85;text-decoration:none;white-space:nowrap}
+.wrap{max-width:1080px;margin:0 auto;padding:20px 16px 64px}
 a{color:#1b6ca8;text-decoration:none}a:hover{text-decoration:underline}
-h1{font-size:2rem;line-height:1.3;margin:.2em 0}
-h2{margin-top:2.2em;border-bottom:2px solid #2aabee;padding-bottom:.25em}
-table{border-collapse:collapse;width:100%;margin:1em 0;font-size:.95rem}
-th,td{border:1px solid #d7dee5;padding:7px 10px;text-align:left;vertical-align:top}
-th{background:#2aabee;color:#fff}
-.hero{background:linear-gradient(120deg,#0d1b30,#1b6ea5);color:#fff;border-radius:14px;padding:28px 24px;margin-top:12px}
-.hero a{color:#9adcff}.hero h1{color:#ffe58a}
-.meta{opacity:.85;font-size:.9rem}
-.lang{float:right}
+.hero{background:linear-gradient(130deg,#0a1830 0%,#14507e 55%,#229ed9 100%);color:#fff;border-radius:20px;padding:38px 34px;margin-top:6px;box-shadow:0 12px 32px rgba(13,43,77,.25)}
+.hero a{color:#9adcff}.hero h1{color:#fff;font-size:2.3rem;line-height:1.25;margin:.1em 0 .35em}
+.hero p{margin:.3em 0;opacity:.95}
+.hero .meta{opacity:.85;font-size:.9rem}
+.searchbar{margin:18px 0 4px}
+.searchbar input{width:100%;font-size:1.02rem;padding:13px 18px;border-radius:14px;border:1.5px solid #c9d8e4;background:#fff;color:#1c2733;outline:none;box-shadow:0 2px 10px rgba(13,43,77,.06)}
+.searchbar input:focus{border-color:#229ed9}
+.qmeta{font-size:.85rem;opacity:.7;padding:4px 6px;min-height:1.2em}
+h2{margin:26px 0 0;background:#fff;border-radius:14px 14px 0 0;padding:15px 20px 7px;font-size:1.28rem;color:#0d1b30;box-shadow:0 1px 4px rgba(13,43,77,.07);border-bottom:none;scroll-margin-top:70px}
+h2 .cnt{font-size:.8rem;background:#e8f1f8;color:#175d85;border-radius:999px;padding:1px 9px;margin-left:8px;vertical-align:2px;font-weight:600}
+table{border-collapse:collapse;width:100%;margin:0 0 6px;background:#fff;font-size:.95rem;border-radius:0 0 14px 14px;box-shadow:0 1px 4px rgba(13,43,77,.07);overflow:hidden}
+th,td{border:none;border-top:1px solid #e6edf3;padding:8px 14px;text-align:left;vertical-align:top}
+th{background:#f2f7fb;color:#175d85;font-size:.86rem;letter-spacing:.02em}
+tr:hover td{background:#f5fafd}
+tr td:first-child{white-space:nowrap}
+.wrap>p{background:#fff;margin:0;padding:2px 20px 8px;box-shadow:0 1px 4px rgba(13,43,77,.07);font-size:.93rem}
+div[style]{border-radius:16px!important;box-shadow:0 4px 18px rgba(240,180,41,.25)}
+div[style] h2{background:transparent;box-shadow:none;padding:2px 0 0;margin:12px 0 0;border-radius:0}
+.faq{background:#fff;border-radius:0 0 14px 14px;padding:4px 20px 14px;box-shadow:0 1px 4px rgba(13,43,77,.07)}
 .faq p{margin:.4em 0 1em}
-footer{margin-top:3em;font-size:.85rem;opacity:.75}
 tr.own td{background:#fff3d6!important}
-@media (prefers-color-scheme:dark){tr.own td{background:rgba(240,180,41,.22)!important}}
+footer{margin-top:3em;font-size:.85rem;opacity:.75}
+.totop{position:fixed;right:18px;bottom:18px;background:#229ed9;color:#fff;border-radius:999px;padding:8px 14px;font-size:.85rem;box-shadow:0 4px 14px rgba(13,43,77,.3);text-decoration:none;z-index:60}
+@media (prefers-color-scheme:dark){
+body{background:#0b1220;color:#e8eef4}
+.topbar{background:rgba(11,18,32,.88);border-color:#22344a}
+.brand{color:#e8eef4}.topbar nav a{background:#1a2a3d;color:#9adcff}
+.topbar .ext{color:#9adcff}
+h2{background:#141f2e;color:#e8eef4;box-shadow:none}
+table{background:#141f2e;box-shadow:none}
+th{background:#1a2a3d;color:#9adcff}
+th,td{border-top-color:#243447}
+tr:hover td{background:#182636}
+.wrap>p{background:#141f2e;box-shadow:none}
+.faq{background:#141f2e;box-shadow:none}
+.searchbar input{background:#141f2e;color:#e8eef4;border-color:#2b3f57}
+tr.own td{background:rgba(240,180,41,.22)!important}
+a{color:#6ab3f3}
+}
+@media (max-width:640px){.hero{padding:26px 20px}.hero h1{font-size:1.7rem}td:first-child{white-space:normal}}
 </style>
 </head>
 <body>
+<div class="topbar"><div class="topbar-in"><div class="brand">Awesome <span>Telegram Bots</span></div><nav id="nav"></nav><a class="ext" href="en.html">EN</a><a class="ext" href="https://github.com/Armorys/awesome-telegram-bots-cn">GitHub</a></div></div>
 <div class="wrap">
-<div class="lang"><a href="en.html">English</a> | <a href="https://github.com/Armorys/awesome-telegram-bots-cn">GitHub</a></div>
+
 <header class="hero">
 <h1>😎 Awesome Telegram Bots（中文精选）</h1>
 <p>精选 104 个实用 Telegram Bot，涵盖 AI、群管理、资源搜索、下载、开发工具、娱乐等，附月活参考。最近核验：<span id="vdate">2026-12-02</span>。</p>
 <p class="meta">数据与完整列表也同步维护在 <a href="https://github.com/Armorys/awesome-telegram-bots-cn">GitHub</a>，欢迎 Star 与投稿。</p>
 </header>
+<div class="searchbar"><input id="q" type="search" placeholder="🔍 搜索机器人名称或关键词，如：极搜 / 下载 / 翻译…" autocomplete="off"><div class="qmeta" id="qmeta"></div></div>
 <div style="background:#fff8e6;border:1.5px solid #f0b429;border-radius:12px;padding:6px 20px 14px;margin:18px 0">
 <h2>🔥 本站推荐：全球黑客新闻推送</h2>
 <p><strong><a href="https://t.me/HackerNewsPush_bot">@HackerNewsPush_bot</a></strong> — 全球黑客与网络安全新闻精选推送，带图 + 摘要，24 小时更新。订阅频道 <strong><a href="https://t.me/hackernewer">@hackernewer</a></strong>，第一时间掌握勒索软件、数据泄露与重大漏洞动态。</p>
@@ -221,5 +259,37 @@ tr.own td{background:#fff3d6!important}
 </footer>
 </div>
 <script>try{var d=new Date();var p=function(n){return (n<10?'0':'')+n};document.getElementById('vdate').textContent=d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate());}catch(e){}</script>
+<a class="totop" href="#">↑ 顶部</a>
+
+<script>
+(function(){
+  var hs=[].slice.call(document.querySelectorAll('.wrap h2'));
+  hs.forEach(function(h,i){h.id='sec-'+(i+1)});
+  var nav=document.getElementById('nav');
+  hs.forEach(function(h){
+    var t=h.textContent.trim();
+    if(t.indexOf('常见问题')>-1||t.indexOf('本站推荐')>-1)return;
+    var a=document.createElement('a');a.href='#'+h.id;a.textContent=t.replace(/^[^\u4e00-\u9fa5A-Za-z]*/,'');nav.appendChild(a);
+    var el=h.nextElementSibling;while(el&&el.tagName!=='TABLE'&&el.tagName!=='DIV'){el=el.nextElementSibling}
+    if(el&&el.tagName==='TABLE'){var c=document.createElement('span');c.className='cnt';c.textContent=(el.querySelectorAll('tr').length-1)+' 个';h.appendChild(c)}
+  });
+  var q=document.getElementById('q'),qm=document.getElementById('qmeta');
+  if(!q)return;
+  var rows=[].slice.call(document.querySelectorAll('.wrap table tr')).filter(function(r){return r.querySelector('td')});
+  q.addEventListener('input',function(){
+    var v=q.value.trim().toLowerCase(),shown=0;
+    rows.forEach(function(r){var hit=!v||r.textContent.toLowerCase().indexOf(v)>-1;r.style.display=hit?'':'none';if(hit)shown++});
+    hs.forEach(function(h){
+      if(!h.parentElement.classList.contains('wrap'))return;
+      var els=[],el=h.nextElementSibling,vis=false;
+      while(el&&el.tagName!=='H2'){els.push(el);if(el.tagName==='TABLE'){vis=[].some.call(el.querySelectorAll('tr'),function(r){return r.style.display!=='none'&&r.querySelector('td')})}el=el.nextElementSibling}
+      var show=!v||vis;
+      h.style.display=show?'':'none';
+      els.forEach(function(e){e.style.display=show?'':'none'});
+    });
+    qm.textContent=v?('找到 '+shown+' 个匹配条目'):'';
+  });
+})();
+</script>
 </body>
 </html>
