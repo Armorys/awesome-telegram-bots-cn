@@ -157,13 +157,13 @@ AI 机器人迭代很快，本节只收录已核验主页、仍在活跃运营�
 
 | 机器人 | 功能说明 | 月活（参考） |
 |------|------|------|
-| **[@jiso](https://t.me/jsjs?start=ref2477BE58)** | 极搜：搜索群、频道、视频、音乐、电影、新闻，综合能力强 | 约 37 万 |
+| **[@jsjs](https://t.me/jsjs?start=ref2477BE58)** | 极搜：搜索群、频道、视频、音乐、电影、新闻，综合能力强 | 约 37 万 |
 | **[@soso](https://t.me/soso?start=a_6471342391)** | SOSO 搜搜：关键词搜索群组、频道、视频 | 约 112 万 |
 | **[@CJSY](https://t.me/CJSY)** | 超级索引：多维度搜索群组、频道与媒体 | 约 84 万 |
 | **[@smss](https://t.me/smss)** | 神马搜索：搜索关联群组与频道资源 | 约 58 万 |
 | **[@souqings](https://t.me/souqings)** | 搜擎 · SOUQING | — |
 | **[@SearcheeBot](https://t.me/SearcheeBot)** | 搜索 Telegram 频道与群组（TGStat 出品） | 约 25 万 |
-| **[@jisou](https://t.me/jsjs?start=ref2477BE58)** | 极搜（主入口） | — |
+| **[@jsjs](https://t.me/jsjs?start=ref2477BE58)** | 极搜（主入口） | — |
 | **[@kuai](https://t.me/kuai?start=a_2Z0VBTY)** | 快搜 | — |
 | **[@soula](https://t.me/soula)** | 搜啦：关键词检索群组、频道与资源 | 约 2.3 万 |
 | **[@aiso](https://t.me/aiso)** | aiso 中文搜索：发送词语查找群组与公开内容 | 约 1.8 万 |
@@ -309,7 +309,7 @@ AI 机器人迭代很快，本节只收录已核验主页、仍在活跃运营�
 ## 常见问题（FAQ）
 
 **Q：Telegram 机器人怎么找？**
-A：先按用途在本列表的分类里找；找群组、频道、视频等资源，用「电报资源搜索」分类里的极搜（@jiso）、SOSO（@soso）、超级索引（@CJSY）。
+A：先按用途在本列表的分类里找；找群组、频道、视频等资源，用「电报资源搜索」分类里的极搜（@jsjs）、SOSO（@soso）、超级索引（@CJSY）。
 
 **Q：群管理机器人推荐哪个？**
 A：要功能全面选 Combot（@combot）或 Rose（@MissRose_bot）；只需要入群验证码选 Shieldy（@shieldy_bot）或入群验证机器人（@P4CaptchaBot）；广告多再加 Protectron（@ProtectronBot）拦截链接广告。
