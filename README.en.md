@@ -116,14 +116,13 @@ Resource bots may surface third-party content; check legality yourself.
 |------|------|------|
 | **[@jsjs](https://t.me/jsjs?start=ref2477BE58)** | Jisou: search groups, channels, videos, music, movies and news | ~373K |
 | **[@soso](https://t.me/soso?start=a_6471342391)** | SOSO: keyword search for groups, channels and videos | ~1.12M |
-| **[@CJSY](https://t.me/CJSY)** | Super Index: multi-dimensional search for groups, channels and media | ~841K |
-| **[@smss](https://t.me/smss)** | Shenma Search: find related groups and channel resources | ~577K |
+| **[@CJSY](https://t.me/CJSY?start=6471342391)** | Super Index: multi-dimensional search for groups, channels and media | ~841K |
+| **[@smss](https://t.me/smss?start=spread_6471342391)** | Shenma Search: find related groups and channel resources | ~577K |
 | **⭐ [@souqings](https://t.me/souqings)** | SOUQING (our own) | — |
 | **[@SearcheeBot](https://t.me/SearcheeBot)** | Search Telegram channels and groups (by TGStat) | ~250K |
 | **[@kuai](https://t.me/kuai?start=a_2Z0VBTY)** | Kuaisou: fast search | — |
 | **[@soula](https://t.me/soula)** | Soula: keyword search for groups, channels and resources | ~23K |
-| **[@aiso](https://t.me/aiso)** | aiso Chinese search: find groups and public content by keyword | ~18K |
-| **[@ikuaisobot](https://t.me/ikuaisobot)** | iKuaisou: Chinese group and resource search | — |
+| **[@aiso](https://t.me/aiso?start=telegram_6471342391)** | aiso Chinese search: find groups and public content by keyword | ~18K |
 | **[@sotv](https://t.me/sotv)** | Movie and TV resource search, works in groups | ~62K |
 | **[@sosdbot](https://t.me/sosdbot)** | E-book search (@sobook) | — |
 | **[@movie_scraper_bot](https://t.me/movie_scraper_bot)** | Movie information lookup | — |

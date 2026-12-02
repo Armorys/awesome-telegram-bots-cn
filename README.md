@@ -117,14 +117,13 @@
 |------|------|------|
 | **[@jsjs](https://t.me/jsjs?start=ref2477BE58)** | 极搜：搜索群、频道、视频、音乐、电影、新闻，综合能力强 | 约 37 万 |
 | **[@soso](https://t.me/soso?start=a_6471342391)** | SOSO 搜搜：关键词搜索群组、频道、视频 | 约 112 万 |
-| **[@CJSY](https://t.me/CJSY)** | 超级索引：多维度搜索群组、频道与媒体 | 约 84 万 |
-| **[@smss](https://t.me/smss)** | 神马搜索：搜索关联群组与频道资源 | 约 58 万 |
+| **[@CJSY](https://t.me/CJSY?start=6471342391)** | 超级索引：多维度搜索群组、频道与媒体 | 约 84 万 |
+| **[@smss](https://t.me/smss?start=spread_6471342391)** | 神马搜索：搜索关联群组与频道资源 | 约 58 万 |
 | **⭐ [@souqings](https://t.me/souqings)** | 搜擎 · SOUQING（本站自营） | — |
 | **[@SearcheeBot](https://t.me/SearcheeBot)** | 搜索 Telegram 频道与群组（TGStat 出品） | 约 25 万 |
 | **[@kuai](https://t.me/kuai?start=a_2Z0VBTY)** | 快搜 | — |
 | **[@soula](https://t.me/soula)** | 搜啦：关键词检索群组、频道与资源 | 约 2.3 万 |
-| **[@aiso](https://t.me/aiso)** | aiso 中文搜索：发送词语查找群组与公开内容 | 约 1.8 万 |
-| **[@ikuaisobot](https://t.me/ikuaisobot)** | i 快搜：中文群组与资源搜索 | — |
+| **[@aiso](https://t.me/aiso?start=telegram_6471342391)** | aiso 中文搜索：发送词语查找群组与公开内容 | 约 1.8 万 |
 | **[@sotv](https://t.me/sotv)** | 影视资源查询，支持群内使用 | 约 6.2 万 |
 | **[@sosdbot](https://t.me/sosdbot)** | 电子书搜索（@sobook） | — |
 | **[@movie_scraper_bot](https://t.me/movie_scraper_bot)** | 电影信息查询 | — |
