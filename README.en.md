@@ -4,7 +4,7 @@
 
 > ⭐ A high-quality **Awesome List of Telegram bots**, curated for Chinese-speaking users
 > 📚 **100+** hand-picked bots: AI, group management, resource search, downloads, developer tools, fun and more
-> 🚀 Continuously updated (last verified: 2026-10-31)
+> 🚀 Continuously updated (last verified: 2026-12-02)
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
@@ -35,7 +35,7 @@ Found a dead bot? Please open an Issue and let us know.
 
 ## 🔥 Featured: Global Hacker News Push
 
-> **[@HackerNewsPush_bot](https://t.me/HackerNewsPush_bot)** — Curated global hacking & cybersecurity news: aggregates 8 top security outlets (The Hacker News, BleepingComputer, Dark Reading and more) with images and summaries, updated 24 hours a day. Subscribe to **[@hackernewer](https://t.me/hackernewer)** for ransomware, data breach and critical vulnerability alerts.
+> **[@HackerNewsPush_bot](https://t.me/HackerNewsPush_bot)** — Curated global hacking & cybersecurity news with images and summaries, updated 24 hours a day. Subscribe to **[@hackernewer](https://t.me/hackernewer)** for ransomware, data breach and critical vulnerability alerts.
 
 ---
 
@@ -46,7 +46,7 @@ Covering the most common use cases (official / AI / search / group admin / downl
 | Bot | Use case | Notes |
 |------|------|------|
 | **[BotFather](https://t.me/BotFather)** | Create bots | Official entry point to create and manage your own bots |
-| **[极搜](https://t.me/jisou?start=a_6471342391)** | Search | Search groups, channels, videos, music, movies and news |
+| **[极搜](https://t.me/jsjs?start=ref2477BE58)** | Search | Search groups, channels, videos, music, movies and news |
 | **[Combot](https://t.me/combot)** | Group admin | Full-featured group management, analytics and anti-spam |
 | **[Shieldy](https://t.me/shieldy_bot)** | Join captcha | Captcha verification that blocks raid bots |
 | **[GPT-4 Telegram Bot](https://t.me/GPT4Telegrambot)** | AI chat | ChatGPT, Claude, Gemini, DeepSeek and image generation, ~5.08M monthly users |
@@ -72,9 +72,9 @@ Covering the most common use cases (official / AI / search / group admin / downl
 - [Top 10 Must-Haves](#top-10-must-haves)
 - [How to Add a Bot to a Group](#how-to-add-a-bot-to-a-group)
 - [Official & Developer Tools](#official--developer-tools)
-- [AI Bots](#ai-bots)
-- [Group & Channel Management](#group--channel-management)
 - [Resource Search & Videos](#resource-search--videos)
+- [Group & Channel Management](#group--channel-management)
+- [AI Bots](#ai-bots)
 - [Free Lookup Bots](#free-lookup-bots)
 - [Downloads & Media](#downloads--media)
 - [Office & Productivity](#office--productivity)
@@ -108,17 +108,30 @@ Covering the most common use cases (official / AI / search / group admin / downl
 
 ---
 
-## AI Bots
+## Resource Search & Videos
 
-AI bots change fast. This section only lists bots whose profiles were verified as active; try small amounts first before paying. See also the sub-list [Awesome Telegram AI Bots](https://github.com/Armorys/awesome-telegram-bots-ai).
+Resource bots may surface third-party content; check legality yourself.
 
 | Bot | Description | Monthly users (ref.) |
 |------|------|------|
-| **[@GPT4Telegrambot](https://t.me/GPT4Telegrambot)** | All-in-one AI: ChatGPT, Claude, Gemini, DeepSeek chat and image generation | ~5.08M |
-| **[@chatgpt_tfrbot](https://t.me/chatgpt_tfrbot)** | OmniAI: multi-model AI chat (OpenAI, Anthropic, xAI, Google, DeepSeek and more) | — |
-| **[@SigmaAIgptBot](https://t.me/SigmaAIgptBot)** | Sigma AI: ChatGPT chat + DALL-E image generation | — |
-| **[@midjourneyfreebot](https://t.me/midjourneyfreebot)** | Free AI art generation (Midjourney-based, third-party) | — |
-| **[@AIImageBot](https://t.me/AIImageBot)** | Text To Image: generate images from text prompts | — |
+| **[@jsjs](https://t.me/jsjs?start=ref2477BE58)** | Jisou: search groups, channels, videos, music, movies and news | ~373K |
+| **[@soso](https://t.me/soso?start=a_6471342391)** | SOSO: keyword search for groups, channels and videos | ~1.12M |
+| **[@CJSY](https://t.me/CJSY?start=6471342391)** | Super Index: multi-dimensional search for groups, channels and media | ~841K |
+| **[@smss](https://t.me/smss?start=spread_6471342391)** | Shenma Search: find related groups and channel resources | ~577K |
+| **⭐ [@souqings](https://t.me/souqings)** | SOUQING (our own) | — |
+| **[@SearcheeBot](https://t.me/SearcheeBot)** | Search Telegram channels and groups (by TGStat) | ~250K |
+| **[@kuai](https://t.me/kuai?start=a_2Z0VBTY)** | Kuaisou: fast search | — |
+| **[@soula](https://t.me/soula)** | Soula: keyword search for groups, channels and resources | ~23K |
+| **[@aiso](https://t.me/aiso?start=telegram_6471342391)** | aiso Chinese search: find groups and public content by keyword | ~18K |
+| **[@sotv](https://t.me/sotv)** | Movie and TV resource search, works in groups | ~62K |
+| **[@sosdbot](https://t.me/sosdbot)** | E-book search (@sobook) | — |
+| **[@movie_scraper_bot](https://t.me/movie_scraper_bot)** | Movie information lookup | — |
+| **[@aliyunshare_bot](https://t.me/aliyunshare_bot)** | Aliyun Drive resource search and submissions | — |
+| **[@AliYunPanBot](https://t.me/AliYunPanBot)** | Aliyun Drive resource search and submissions | — |
+| **[@youtube](https://t.me/youtube)** | YouTube video search | ~227K |
+| **[@qunzudaquan_bot](https://t.me/qunzudaquan_bot)** | Group directory: search Chinese group listings | — |
+| **[@zh_secretary_bot](https://t.me/zh_secretary_bot)** | Index secretary: discover groups and channels | — |
+| **[@zh_groups_bot](https://t.me/zh_groups_bot)** | Chinese group search and recommendations | — |
 
 
 ---
@@ -150,32 +163,17 @@ For group owners and admins: combine one verification bot with one management bo
 
 ---
 
-## Resource Search & Videos
+## AI Bots
 
-Resource bots may surface third-party content; check legality yourself.
+AI bots change fast. This section only lists bots whose profiles were verified as active; try small amounts first before paying. See also the sub-list [Awesome Telegram AI Bots](https://github.com/Armorys/awesome-telegram-bots-ai).
 
 | Bot | Description | Monthly users (ref.) |
 |------|------|------|
-| **[@jiso](https://t.me/jisou?start=a_6471342391)** | Jisou: search groups, channels, videos, music, movies and news | ~373K |
-| **[@soso](https://t.me/soso?start=a_6471342391)** | SOSO: keyword search for groups, channels and videos | ~1.12M |
-| **[@CJSY](https://t.me/CJSY)** | Super Index: multi-dimensional search for groups, channels and media | ~841K |
-| **[@smss](https://t.me/smss)** | Shenma Search: find related groups and channel resources | ~577K |
-| **[@souqings](https://t.me/souqings)** | SOUQING | — |
-| **[@SearcheeBot](https://t.me/SearcheeBot)** | Search Telegram channels and groups (by TGStat) | ~250K |
-| **[@jisou](https://t.me/jisou?start=a_6471342391)** | Jisou (main entry) | — |
-| **[@kuai](https://t.me/kuai?start=a_2Z0VBTY)** | Kuaisou: fast search | — |
-| **[@soula](https://t.me/soula)** | Soula: keyword search for groups, channels and resources | ~23K |
-| **[@aiso](https://t.me/aiso)** | aiso Chinese search: find groups and public content by keyword | ~18K |
-| **[@ikuaisobot](https://t.me/ikuaisobot)** | iKuaisou: Chinese group and resource search | — |
-| **[@sotv](https://t.me/sotv)** | Movie and TV resource search, works in groups | ~62K |
-| **[@sosdbot](https://t.me/sosdbot)** | E-book search (@sobook) | — |
-| **[@movie_scraper_bot](https://t.me/movie_scraper_bot)** | Movie information lookup | — |
-| **[@aliyunshare_bot](https://t.me/aliyunshare_bot)** | Aliyun Drive resource search and submissions | — |
-| **[@AliYunPanBot](https://t.me/AliYunPanBot)** | Aliyun Drive resource search and submissions | — |
-| **[@youtube](https://t.me/youtube)** | YouTube video search | ~227K |
-| **[@qunzudaquan_bot](https://t.me/qunzudaquan_bot)** | Group directory: search Chinese group listings | — |
-| **[@zh_secretary_bot](https://t.me/zh_secretary_bot)** | Index secretary: discover groups and channels | — |
-| **[@zh_groups_bot](https://t.me/zh_groups_bot)** | Chinese group search and recommendations | — |
+| **[@GPT4Telegrambot](https://t.me/GPT4Telegrambot)** | All-in-one AI: ChatGPT, Claude, Gemini, DeepSeek chat and image generation | ~5.08M |
+| **[@chatgpt_tfrbot](https://t.me/chatgpt_tfrbot)** | OmniAI: multi-model AI chat (OpenAI, Anthropic, xAI, Google, DeepSeek and more) | — |
+| **[@SigmaAIgptBot](https://t.me/SigmaAIgptBot)** | Sigma AI: ChatGPT chat + DALL-E image generation | — |
+| **[@midjourneyfreebot](https://t.me/midjourneyfreebot)** | Free AI art generation (Midjourney-based, third-party) | — |
+| **[@AIImageBot](https://t.me/AIImageBot)** | Text To Image: generate images from text prompts | — |
 
 
 ---
@@ -298,6 +296,7 @@ Respect platform copyright rules; for personal learning use only.
 
 - **Best of Telegram** — https://bestoftelegram.com/bots
 - **StoreBot** — https://storebot.me
+- **tg.bot** — https://tg.bot/cn (A manually reviewed Telegram bot directory with 540+ bots in 14 languages; each listing shows its permissions, pricing, and risks, and rankings are not paid for. You can also search from any chat by typing [@seekabot_bot](https://t.me/seekabot_bot))
 - **GramBots** — https://www.grambots.com
 - **Telegram channel**: [@bots_telegrambot](https://t.me/bots_telegrambot)
 - **Related curated lists**: [codertesla/telegram-bots](https://github.com/codertesla/telegram-bots), [TGrpg/awesome-telegram](https://github.com/TGrpg/awesome-telegram)
@@ -307,7 +306,7 @@ Respect platform copyright rules; for personal learning use only.
 ## FAQ
 
 **Q: How do I find Telegram bots?**
-A: Start with the categories in this list. To find groups, channels and videos, use the search bots in "Resource Search & Videos", such as Jisou (@jiso), SOSO (@soso) and Super Index (@CJSY).
+A: Start with the categories in this list. To find groups, channels and videos, use the search bots in "Resource Search & Videos", such as Jisou (@jsjs), SOSO (@soso) and Super Index (@CJSY).
 
 **Q: Which group management bot should I pick?**
 A: For full features choose Combot (@combot) or Rose (@MissRose_bot). For join captcha only, Shieldy (@shieldy_bot) or @P4CaptchaBot. If link ads are a problem, add Protectron (@ProtectronBot).
@@ -322,7 +321,7 @@ A: Use @freedlvideo_bot for multi-platform parsing, @utubest_Bot or @YtbDownBot 
 A: Grant only the permissions a bot needs. Never enter passwords, verification codes or payment details in a bot chat. Be extra careful with bots asking for top-ups or paid API access. Report abusive bots to @SpamBot.
 
 **Q: How often is this list updated?**
-A: Continuously. Monthly user figures come from public community data (last verified 2026-10-31) and are for reference only. Please open an Issue for dead entries.
+A: Continuously. Monthly user figures come from public community data (last verified 2026-12-02) and are for reference only. Please open an Issue for dead entries.
 
 ---
 
