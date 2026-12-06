@@ -273,7 +273,7 @@ Respect platform copyright rules; for personal learning use only.
 | **[@LotteryHelperBot](https://t.me/LotteryHelperBot)** | Giveaway helper for groups | — |
 | **[@tgLotteryBot](https://t.me/tgLotteryBot)** | Lottery and giveaway bot | — |
 | **[@cnLottery_bot](https://t.me/cnLottery_bot)** | Chinese giveaway bot | — |
-| **[@fengdrawbot](https://t.me/fengdrawbot)** | Giveaway secretary for group events | — |
+| **[@randymbot](https://t.me/randymbot)** | Giveaway assistant: run giveaways in groups/channels and randomly pick participants (open source) | ~80K |
 
 
 ---

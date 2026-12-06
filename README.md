@@ -274,7 +274,7 @@ AI 机器人迭代很快，本节只收录已核验主页、仍在活跃运营�
 | **[@LotteryHelperBot](https://t.me/LotteryHelperBot)** | 抽奖助手：群组抽奖活动 | — |
 | **[@tgLotteryBot](https://t.me/tgLotteryBot)** | Lottery Bot：抽奖助手 | — |
 | **[@cnLottery_bot](https://t.me/cnLottery_bot)** | Telegram 抽奖助手（中文） | — |
-| **[@fengdrawbot](https://t.me/fengdrawbot)** | 抽奖秘书：群组抽奖活动 | — |
+| **[@randymbot](https://t.me/randymbot)** | 抽奖助手：群组/频道抽奖，随机抽取参与者（开源） | 约 8 万 |
 
 
 ---
