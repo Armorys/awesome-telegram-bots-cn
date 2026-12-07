@@ -29,7 +29,7 @@ Found a dead bot? Please open an Issue and let us know.
 ## 📦 Sub-projects
 
 - [Awesome Telegram AI Bots](https://github.com/Armorys/awesome-telegram-bots-ai)
-- [3D Robot Personal Navigation Site · Build Tutorial](https://github.com/Armorys/personal-navigation-website) — the author's personal site [l.lrbilool.kdns.fr](https://l.lrbilool.kdns.fr/) was built with this tutorial: an animated 3D robot + link dashboard, running free on Cloudflare Workers
+- [3D Robot Personal Navigation Site · Build Tutorial](https://github.com/Armorys/personal-navigation-website) — the author's personal site [r.lrbilool.com](https://r.lrbilool.com/) was built with this tutorial: an animated 3D robot + link dashboard, running free on Cloudflare Workers
 
 ---
 
@@ -253,7 +253,7 @@ Respect platform copyright rules; for personal learning use only.
 | **[@TranslateBot](https://t.me/TranslateBot)** | Google Translate engine, multi-language | — |
 | **[@YTranslateBot](https://t.me/YTranslateBot)** | Yandex Translate engine, multi-language | ~41K |
 | **[@TgTranslatorBot](https://t.me/TgTranslatorBot)** | Real-time group translation, 100+ languages | ~28K |
-| **[@BabelgramBot](https://t.me/BabelgramBot)** | Group-chat auto-translation: real-time translation in groups, plus inline translation in any chat | — |
+| **[@TransChat_bot](https://t.me/TransChat_bot)** | AI group-chat translation with context awareness | — |
 | **[@WikiBot](https://t.me/WikiBot)** | Wikipedia search | — |
 | **[@WeatherBot](https://t.me/WeatherBot)** | Weather forecasts | — |
 | **[@dicbot](https://t.me/dicbot)** | Dictionary lookup | — |

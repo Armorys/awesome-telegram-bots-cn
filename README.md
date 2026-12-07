@@ -29,7 +29,7 @@
 ## 📦 子项目
 
 - [Telegram AI 机器人精选](https://github.com/Armorys/awesome-telegram-bots-ai)
-- [3D 机器人个人导航站 · 搭建教程](https://github.com/Armorys/personal-navigation-website) —— 作者的个人网站 [l.lrbilool.kdns.fr](https://l.lrbilool.kdns.fr/) 就是按这篇教程搭的：会动的 3D 机器人 + 链接面板，免费跑在 Cloudflare Workers 上
+- [3D 机器人个人导航站 · 搭建教程](https://github.com/Armorys/personal-navigation-website) —— 作者的个人网站 [r.lrbilool.com](https://r.lrbilool.com/) 就是按这篇教程搭的：会动的 3D 机器人 + 链接面板，免费跑在 Cloudflare Workers 上
 
 ---
 
@@ -254,7 +254,7 @@ AI 机器人迭代很快，本节只收录已核验主页、仍在活跃运营�
 | **[@TranslateBot](https://t.me/TranslateBot)** | Google 翻译引擎，多语言双向互译 | — |
 | **[@YTranslateBot](https://t.me/YTranslateBot)** | Yandex 翻译引擎，多语言支持 | 约 4.1 万 |
 | **[@TgTranslatorBot](https://t.me/TgTranslatorBot)** | 群组专用实时翻译，支持 100+ 语言自动互译 | 约 2.8 万 |
-| **[@BabelgramBot](https://t.me/BabelgramBot)** | 群聊自动翻译，支持群组实时互译与内联翻译 | — |
+| **[@TransChat_bot](https://t.me/TransChat_bot)** | AI 群聊翻译，支持上下文理解 | — |
 | **[@WikiBot](https://t.me/WikiBot)** | 维基百科搜索 | — |
 | **[@WeatherBot](https://t.me/WeatherBot)** | 天气预报查询 | — |
 | **[@dicbot](https://t.me/dicbot)** | 词典查询 | — |
