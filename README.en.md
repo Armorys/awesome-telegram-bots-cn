@@ -253,7 +253,7 @@ Respect platform copyright rules; for personal learning use only.
 | **[@TranslateBot](https://t.me/TranslateBot)** | Google Translate engine, multi-language | — |
 | **[@YTranslateBot](https://t.me/YTranslateBot)** | Yandex Translate engine, multi-language | ~41K |
 | **[@TgTranslatorBot](https://t.me/TgTranslatorBot)** | Real-time group translation, 100+ languages | ~28K |
-| **[@TransChat_bot](https://t.me/TransChat_bot)** | AI group-chat translation with context awareness | — |
+| **[@BabelgramBot](https://t.me/BabelgramBot)** | Group-chat auto-translation: real-time translation in groups, plus inline translation in any chat | — |
 | **[@WikiBot](https://t.me/WikiBot)** | Wikipedia search | — |
 | **[@WeatherBot](https://t.me/WeatherBot)** | Weather forecasts | — |
 | **[@dicbot](https://t.me/dicbot)** | Dictionary lookup | — |
