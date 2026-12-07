@@ -4,7 +4,7 @@
 
 > ⭐ A high-quality **Awesome List of Telegram bots**, curated for Chinese-speaking users
 > 📚 **100+** hand-picked bots: AI, group management, resource search, downloads, developer tools, fun and more
-> 🚀 Continuously updated (last verified: 2026-12-06)
+> 🚀 Continuously updated (last verified: 2026-12-07)
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
@@ -321,7 +321,7 @@ A: Use @freedlvideo_bot for multi-platform parsing, @utubest_Bot or @YtbDownBot 
 A: Grant only the permissions a bot needs. Never enter passwords, verification codes or payment details in a bot chat. Be extra careful with bots asking for top-ups or paid API access. Report abusive bots to @SpamBot.
 
 **Q: How often is this list updated?**
-A: Continuously. Monthly user figures come from public community data (last verified 2026-12-06) and are for reference only. Please open an Issue for dead entries.
+A: Continuously. Monthly user figures come from public community data (last verified 2026-12-07) and are for reference only. Please open an Issue for dead entries.
 
 ---
 
