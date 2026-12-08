@@ -4,7 +4,7 @@
 
 > ⭐ 一份高质量的 **Telegram 机器人 Awesome List（中文版）**
 > 📚 精选 **100+** 实用 Telegram Bot，涵盖 AI、群管理、资源搜索、下载、开发工具、娱乐等
-> 🚀 持续更新，面向中文用户的 Telegram 机器人资源合集（最近核验：2026-12-08）
+> 🚀 持续更新，面向中文用户的 Telegram 机器人资源合集（最近核验：2026-12-07）
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
@@ -254,7 +254,7 @@ AI 机器人迭代很快，本节只收录已核验主页、仍在活跃运营�
 | **[@TranslateBot](https://t.me/TranslateBot)** | Google 翻译引擎，多语言双向互译 | — |
 | **[@YTranslateBot](https://t.me/YTranslateBot)** | Yandex 翻译引擎，多语言支持 | 约 4.1 万 |
 | **[@TgTranslatorBot](https://t.me/TgTranslatorBot)** | 群组专用实时翻译，支持 100+ 语言自动互译 | 约 2.8 万 |
-| **[@TransChat_bot](https://t.me/TransChat_bot)** | AI 群聊翻译，支持上下文理解 | — |
+| **[@BabelgramBot](https://t.me/BabelgramBot)** | 群聊自动翻译，支持群组实时互译与内联翻译 | — |
 | **[@WikiBot](https://t.me/WikiBot)** | 维基百科搜索 | — |
 | **[@WeatherBot](https://t.me/WeatherBot)** | 天气预报查询 | — |
 | **[@dicbot](https://t.me/dicbot)** | 词典查询 | — |
@@ -322,7 +322,7 @@ A：多平台解析用 @freedlvideo_bot；YouTube 专用可用 @utubest_Bot 或 
 A：只授予必要权限；不要在机器人对话里输入密码、验证码、银行卡等敏感信息；涉及充值、付费 API 的格外谨慎；发现作恶机器人可向 @SpamBot 举报。
 
 **Q：这个列表多久更新一次？**
-A：持续更新。条目月活为社区公开数据（最近核验 2026-12-08），仅供参考；发现失效条目欢迎提 Issue。
+A：持续更新。条目月活为社区公开数据（最近核验 2026-12-07），仅供参考；发现失效条目欢迎提 Issue。
 
 ---
 
