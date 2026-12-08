@@ -229,6 +229,7 @@ AI 机器人迭代很快，本节只收录已核验主页、仍在活跃运营�
 | **[@DropmailBot](https://t.me/DropmailBot)** | 临时邮箱 | 约 3.2 万 |
 | **[@apkdl_bot](https://t.me/apkdl_bot)** | APK 下载 | — |
 | **[@Metadatarobot](https://t.me/Metadatarobot)** | 文件元数据查看与移除：图片、音频、文档（≤20 MB），俄语界面 | — |
+| **[@imbawallet_bot](https://t.me/imbawallet_bot)** | IMBA Wallet Telegram 小程序：支持 USDT/TON/BTC 开立虚拟 Visa/Mastercard 卡（Apple Pay / Google Pay）、150+ 国家旅行 eSIM 与 20,000+ 全球数字礼品卡 | — |
 
 
 ---
