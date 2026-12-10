@@ -4,7 +4,7 @@
 
 > ⭐ 一份高质量的 **Telegram 机器人 Awesome List（中文版）**
 > 📚 精选 **100+** 实用 Telegram Bot，涵盖 AI、群管理、资源搜索、下载、开发工具、娱乐等
-> 🚀 持续更新，面向中文用户的 Telegram 机器人资源合集（最近核验：2026-12-09）
+> 🚀 持续更新，面向中文用户的 Telegram 机器人资源合集（最近核验：2026-12-10）
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
@@ -322,7 +322,7 @@ A：多平台解析用 @freedlvideo_bot；YouTube 专用可用 @utubest_Bot 或 
 A：只授予必要权限；不要在机器人对话里输入密码、验证码、银行卡等敏感信息；涉及充值、付费 API 的格外谨慎；发现作恶机器人可向 @SpamBot 举报。
 
 **Q：这个列表多久更新一次？**
-A：持续更新。条目月活为社区公开数据（最近核验 2026-12-09），仅供参考；发现失效条目欢迎提 Issue。
+A：持续更新。条目月活为社区公开数据（最近核验 2026-12-10），仅供参考；发现失效条目欢迎提 Issue。
 
 ---
 
