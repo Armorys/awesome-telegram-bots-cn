@@ -133,6 +133,7 @@
 | **[@qunzudaquan_bot](https://t.me/qunzudaquan_bot)** | 群组大全：中文群组目录搜索 | — |
 | **[@zh_secretary_bot](https://t.me/zh_secretary_bot)** | SE 索引秘书：协助索引和发现群组与频道 | — |
 | **[@zh_groups_bot](https://t.me/zh_groups_bot)** | TGCN 群组频道狐：中文群组搜索与推荐 | — |
+| **[@yun_sou_bot](https://t.me/yun_sou_bot)** | 云搜：中文群组/频道搜索，分类导航与热门搜索 | — |
 
 
 ---
@@ -260,6 +261,7 @@ AI 机器人迭代很快，本节只收录已核验主页、仍在活跃运营�
 | **[@dicbot](https://t.me/dicbot)** | 词典查询 | — |
 | **[@LCxRvsImgSrch_bot](https://t.me/LCxRvsImgSrch_bot)** | 图片反向搜索 | — |
 | **[@imapbot](https://t.me/imapbot)** | IP 与域名信息查询 | — |
+| **[@yun_yi_bot](https://t.me/yun_yi_bot)** | 云译：中英互译，发送文本即译 | — |
 
 
 ---

@@ -132,6 +132,7 @@ Resource bots may surface third-party content; check legality yourself.
 | **[@qunzudaquan_bot](https://t.me/qunzudaquan_bot)** | Group directory: search Chinese group listings | — |
 | **[@zh_secretary_bot](https://t.me/zh_secretary_bot)** | Index secretary: discover groups and channels | — |
 | **[@zh_groups_bot](https://t.me/zh_groups_bot)** | Chinese group search and recommendations | — |
+| **[@yun_sou_bot](https://t.me/yun_sou_bot)** | YunSou: Chinese group/channel search with category navigation and trending searches | — |
 
 
 ---
@@ -259,6 +260,7 @@ Respect platform copyright rules; for personal learning use only.
 | **[@dicbot](https://t.me/dicbot)** | Dictionary lookup | — |
 | **[@LCxRvsImgSrch_bot](https://t.me/LCxRvsImgSrch_bot)** | Reverse image search | — |
 | **[@imapbot](https://t.me/imapbot)** | IP and domain information lookup | — |
+| **[@yun_yi_bot](https://t.me/yun_yi_bot)** | YunYi: Chinese–English translation, send text to translate | — |
 
 
 ---
