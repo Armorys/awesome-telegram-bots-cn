@@ -123,6 +123,7 @@ Resource bots may surface third-party content; check legality yourself.
 | **[@kuai](https://t.me/kuai?start=a_2Z0VBTY)** | Kuaisou: fast search | — |
 | **[@soula](https://t.me/soula)** | Soula: keyword search for groups, channels and resources | ~23K |
 | **[@aiso](https://t.me/aiso?start=telegram_6471342391)** | aiso Chinese search: find groups and public content by keyword | ~18K |
+| **[@haisou](https://t.me/haisou?start=a_6471342391)** | HaiSou: search public channels and groups by keyword | ~567 |
 | **[@sotv](https://t.me/sotv)** | Movie and TV resource search, works in groups | ~62K |
 | **[@sosdbot](https://t.me/sosdbot)** | E-book search (@sobook) | — |
 | **[@movie_scraper_bot](https://t.me/movie_scraper_bot)** | Movie information lookup | — |

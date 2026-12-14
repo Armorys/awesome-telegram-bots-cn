@@ -124,6 +124,7 @@
 | **[@kuai](https://t.me/kuai?start=a_2Z0VBTY)** | 快搜 | — |
 | **[@soula](https://t.me/soula)** | 搜啦：关键词检索群组、频道与资源 | 约 2.3 万 |
 | **[@aiso](https://t.me/aiso?start=telegram_6471342391)** | aiso 中文搜索：发送词语查找群组与公开内容 | 约 1.8 万 |
+| **[@haisou](https://t.me/haisou?start=a_6471342391)** | 海搜：关键词搜索公开频道与群组 | 约 567 |
 | **[@sotv](https://t.me/sotv)** | 影视资源查询，支持群内使用 | 约 6.2 万 |
 | **[@sosdbot](https://t.me/sosdbot)** | 电子书搜索（@sobook） | — |
 | **[@movie_scraper_bot](https://t.me/movie_scraper_bot)** | 电影信息查询 | — |
