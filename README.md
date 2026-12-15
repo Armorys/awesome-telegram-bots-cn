@@ -231,6 +231,7 @@ AI 机器人迭代很快，本节只收录已核验主页、仍在活跃运营�
 | **[@DropmailBot](https://t.me/DropmailBot)** | 临时邮箱 | 约 3.2 万 |
 | **[@apkdl_bot](https://t.me/apkdl_bot)** | APK 下载 | — |
 | **[@Metadatarobot](https://t.me/Metadatarobot)** | 文件元数据查看与移除：图片、音频、文档（≤20 MB），俄语界面 | — |
+| **[@seotoolsbest_bot](https://t.me/seotoolsbest_bot)** | 多语言（14种语言）SEO与站长工具目录及 Mini App，收录 180+ 全球工具（关键词、爬虫、外链、AI与排名追踪），支持搜索与 TOP-20 精选 | — |
 
 
 ---
