@@ -230,6 +230,7 @@ Respect platform copyright rules; for personal learning use only.
 | **[@DropmailBot](https://t.me/DropmailBot)** | Disposable temporary email | ~32K |
 | **[@apkdl_bot](https://t.me/apkdl_bot)** | APK downloader | — |
 | **[@Metadatarobot](https://t.me/Metadatarobot)** | Inspect and remove file metadata: images, audio and documents up to 20 MB (Russian interface) | — |
+| **[@seotoolsbest_bot](https://t.me/seotoolsbest_bot)** | Multilingual (14 languages) SEO & webmaster tools directory bot and Mini App with 180+ global tools, search, and TOP-20 picks | — |
 
 
 ---
