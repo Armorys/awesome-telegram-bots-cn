@@ -179,6 +179,8 @@ AI 机器人迭代很快，本节只收录已核验主页、仍在活跃运营�
 | **[@AIImageBot](https://t.me/AIImageBot)** | Text To Image：文字生成图片 | — |
 | **[@linwan_velvet_bot](https://t.me/linwan_velvet_bot)** | 中英双语 AI 陪伴：10 个角色、长期记忆、语音回复、写真与 5 秒短视频（暧昧但不露骨） | — |
 
+- **[@SwitchboardManagerBot](https://t.me/SwitchboardManagerBot)** — 创建你自己的 Telegram 机器人，由 Claude、ChatGPT、GrokBot 或 Muse 回答，免费且开源，官网 https://useswitchboard.chat/
+
 
 ---
 
