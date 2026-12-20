@@ -177,6 +177,7 @@ AI bots change fast. This section only lists bots whose profiles were verified a
 | **[@midjourneyfreebot](https://t.me/midjourneyfreebot)** | Free AI art generation (Midjourney-based, third-party) | — |
 | **[@AIImageBot](https://t.me/AIImageBot)** | Text To Image: generate images from text prompts | — |
 | **[@linwan_velvet_bot](https://t.me/linwan_velvet_bot)** | Bilingual AI companion: 10 characters, long-term memory, voice replies, photos and 5-second short videos (suggestive but not explicit) | — |
+| **[@SwitchboardManagerBot](https://t.me/SwitchboardManagerBot)** | Turn your own Claude / ChatGPT / GrokBot / Muse account into your own Telegram bot; free and open source (bring your own agent subscription) | — |
 
 
 ---
