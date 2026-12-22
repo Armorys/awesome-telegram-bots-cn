@@ -162,6 +162,7 @@
 | **[@RemoveJoinGroupMsgBot](https://t.me/RemoveJoinGroupMsgBot)** | 自动删除群组中的加入 / 离开消息 | — |
 | **[@orgrobot](https://t.me/orgrobot)** | 新成员身份核验与入群管理 | 约 3.2 万 |
 | **[@littleGuardianBot](https://t.me/littleGuardianBot)** | 小守护：适合中小群组的入群验证 | — |
+| **[@DouBiAiBot](https://t.me/DouBiAiBot)** | 逗比：中文 AI 群管，识别并删除广告、新成员答题验证、群聊日报，也能回答群友提问 | 约 3.4 万 |
 
 
 ---
