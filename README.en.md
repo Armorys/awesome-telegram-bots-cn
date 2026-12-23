@@ -161,6 +161,7 @@ For group owners and admins: combine one verification bot with one management bo
 | **[@RemoveJoinGroupMsgBot](https://t.me/RemoveJoinGroupMsgBot)** | Auto-deletes join/leave messages in groups | — |
 | **[@orgrobot](https://t.me/orgrobot)** | New-member identity checks and join management | ~32K |
 | **[@littleGuardianBot](https://t.me/littleGuardianBot)** | Lightweight join verification for small and medium groups | — |
+| **[@DouBiAiBot](https://t.me/DouBiAiBot)** | DouBi: Chinese AI group manager that detects and deletes ads, verifies new members with quizzes, posts a daily group digest, and answers members' questions | ~34K |
 
 
 ---
