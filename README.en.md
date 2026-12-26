@@ -134,6 +134,7 @@ Resource bots may surface third-party content; check legality yourself.
 | **[@zh_secretary_bot](https://t.me/zh_secretary_bot)** | Index secretary: discover groups and channels | — |
 | **[@zh_groups_bot](https://t.me/zh_groups_bot)** | Chinese group search and recommendations | — |
 | **[@yun_sou_bot](https://t.me/yun_sou_bot)** | YunSou: Chinese group/channel search with category navigation and trending searches | — |
+| **[@miao6bot](https://t.me/miao6bot)** | Miaosou: Chinese keyword search for public channels, groups, and the videos, images and text posts in them, with filters by type; web version [https://miao6bot.cc/](https://miao6bot.cc/) | — |
 
 
 ---
