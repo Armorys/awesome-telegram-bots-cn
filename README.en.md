@@ -334,6 +334,7 @@ A: Continuously. Monthly user figures come from public community data (last veri
 ## Contributing
 
 Contributions of high-quality Telegram bots are welcome 🎉
+**Please star this repository before submitting — submissions without a star will not be merged.**
 Please read [CONTRIBUTING.md](CONTRIBUTING.md). Use the `https://t.me/xxx` link format and never add referral parameters.
 
 ---
